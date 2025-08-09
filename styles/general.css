@@ -1,0 +1,6 @@
+body {
+    box-sizing: border-box;
+    padding: 300px;
+    background-color: hsl(221, 100%, 96%);
+    font-family: Hanken Grotesk;
+}
